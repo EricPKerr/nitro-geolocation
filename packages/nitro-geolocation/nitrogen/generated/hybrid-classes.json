@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "classes": {
+    "BackgroundGeolocation": {
+      "android": {
+        "implementation": {
+          "className": "HybridBackgroundGeolocation"
+        },
+        "language": "kotlin"
+      },
+      "apple": {
+        "implementation": {
+          "className": "HybridBackgroundGeolocation"
+        },
+        "language": "swift"
+      }
+    },
+    "Geolocation": {
+      "android": {
+        "implementation": {
+          "className": "HybridGeolocation"
+        },
+        "language": "kotlin"
+      },
+      "apple": {
+        "implementation": {
+          "className": "HybridGeolocation"
+        },
+        "language": "swift"
+      }
+    }
+  }
+}
