@@ -1,0 +1,6 @@
+nitrogen/generated
+.nitro
+node_modules
+bun.lock
+example/ios
+example/android

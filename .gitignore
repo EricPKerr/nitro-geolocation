@@ -155,3 +155,17 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# NitroUI
+.nitro/
+.build/
+.swiftpm/
+DerivedData/
+**/xcuserdata/
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+example/android/local.properties
+example/android/**/build/
+packages/*/android/build/
+.DS_Store

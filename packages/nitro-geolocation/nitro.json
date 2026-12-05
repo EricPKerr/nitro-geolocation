@@ -1,0 +1,13 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": ["geolocation"],
+  "apple": {
+    "moduleName": "NitroGeolocation"
+  },
+  "android": {
+    "namespace": ["geolocation"],
+    "cxxLibName": "NitroGeolocation"
+  },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}

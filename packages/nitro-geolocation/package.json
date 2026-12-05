@@ -1,0 +1,74 @@
+{
+  "name": "nitro-geolocation",
+  "version": "0.1.0",
+  "description": "Native geolocation for NitroUI apps: Core Location on iOS, fused and platform location on Android, with background tracking, geofencing and activity recognition. Built with Nitro 1.0.",
+  "dependencies": {
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8"
+  },
+  "peerDependencies": {
+    "nitro-ui-core": "^0.3.0",
+    "nitro-ui-renderer": "^0.3.0",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "nitro-ui-core": "0.3.0",
+    "nitro-ui-renderer": "0.3.0",
+    "nitrogen": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "react": "19.3.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "specs": "bun run --bun nitrogen",
+    "test": "bun test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "type": "module",
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "ios",
+    "android",
+    "nitrogen",
+    "nitro.json",
+    "Package.swift",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "nitro-ui",
+    "nitro",
+    "nitro-modules",
+    "geolocation",
+    "location",
+    "gps",
+    "geocoding",
+    "heading",
+    "ios",
+    "android"
+  ],
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./background": {
+      "types": "./src/background/index.ts",
+      "default": "./src/background/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EricPKerr/nitro-geolocation.git",
+    "directory": "packages/nitro-geolocation"
+  }
+}
