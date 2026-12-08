@@ -10,8 +10,12 @@ interface RowProps {
 export function Row({ label, value, color }: RowProps) {
   return (
     <View layout={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 6 }}>
-      <Text color={0x666666ff}>{label}</Text>
-      <Text color={color}>{value}</Text>
+      <Text color={0x666666ff} numberOfLines={1} iosRenderer="core-text">
+        {label}
+      </Text>
+      <Text color={color} numberOfLines={1} iosRenderer="core-text">
+        {value}
+      </Text>
     </View>
   )
 }

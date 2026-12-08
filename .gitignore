@@ -167,5 +167,5 @@ DerivedData/
 **/.cxx/
 example/android/local.properties
 example/android/**/build/
-packages/*/android/build/
+android/build/
 .DS_Store
