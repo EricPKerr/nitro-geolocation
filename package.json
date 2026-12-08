@@ -1,18 +1,83 @@
 {
-  "name": "nitro-geolocation-monorepo",
-  "private": true,
-  "workspaces": [
-    "packages/*",
-    "example"
+  "name": "nitro-geolocation",
+  "version": "0.1.1",
+  "description": "Native geolocation for NitroUI apps: Core Location on iOS, fused and platform location on Android, with background tracking, geofencing and activity recognition. Built with Nitro 1.0.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EricPKerr/nitro-geolocation.git"
+  },
+  "homepage": "https://github.com/EricPKerr/nitro-geolocation#readme",
+  "bugs": {
+    "url": "https://github.com/EricPKerr/nitro-geolocation/issues"
+  },
+  "keywords": [
+    "nitro-ui",
+    "nitro",
+    "nitro-modules",
+    "geolocation",
+    "location",
+    "gps",
+    "geocoding",
+    "heading",
+    "ios",
+    "android"
   ],
+  "type": "module",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./background": {
+      "types": "./src/background/index.ts",
+      "default": "./src/background/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "ios",
+    "android",
+    "nitrogen",
+    "nitro.json",
+    "Package.swift",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
-    "specs": "bun run --cwd packages/nitro-geolocation specs",
-    "typecheck": "bun run --cwd packages/nitro-geolocation typecheck && bun run --cwd example typecheck",
-    "test": "bun run --cwd packages/nitro-geolocation test",
+    "specs": "bun run --bun nitrogen",
+    "typecheck": "tsc --noEmit && bun run --cwd example typecheck",
+    "test": "bun test src",
     "example": "bun run --cwd example"
   },
+  "workspaces": [
+    "example"
+  ],
+  "dependencies": {
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8"
+  },
+  "peerDependencies": {
+    "nitro-ui-core": ">=0.3.0",
+    "nitro-ui-renderer": ">=0.3.0",
+    "react": "*"
+  },
   "devDependencies": {
-    "@types/bun": "^1.3.6",
+    "@types/bun": "^1.4.5",
+    "@types/react": "19.3.3",
+    "nitro-ui-core": "0.4.0",
+    "nitro-ui-renderer": "0.4.0",
+    "nitrogen": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "react": "19.3.0",
     "typescript": "7.0.2"
   }
 }

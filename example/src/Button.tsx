@@ -18,7 +18,7 @@ export function Button({ title, onPress }: ButtonProps) {
       style={{ cornerRadius: 12, background: 0x007affff }}
       layout={{ marginTop: 12, paddingVertical: 12, paddingHorizontal: 16, alignItems: 'center' }}
     >
-      <Text color="white" fontWeight="semibold">
+      <Text color="white" fontWeight="semibold" numberOfLines={1} iosRenderer="core-text">
         {title}
       </Text>
     </View>

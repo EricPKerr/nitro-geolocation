@@ -3,21 +3,20 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "postinstall": "nitro-ui prepare",
+    "postinstall": "mkdir -p node_modules && ln -sfn ../.. node_modules/nitro-geolocation && nitro-ui prepare",
     "start": "nitro-ui start",
     "ios": "nitro-ui ios",
     "android": "nitro-ui android",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "nitro-geolocation": "workspace:*",
-    "nitro-ui-core": "0.3.0",
-    "nitro-ui-renderer": "0.3.0",
-    "nitro-ui-cli": "0.3.0",
+    "nitro-ui-core": "0.4.0",
+    "nitro-ui-renderer": "0.4.0",
+    "nitro-ui-cli": "0.4.0",
     "react": "19.3.0"
   },
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "typescript": "7.0.2"
   }
 }
