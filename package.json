@@ -1,6 +1,6 @@
 {
   "name": "nitro-geolocation",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Native geolocation for NitroUI apps: Core Location on iOS, fused and platform location on Android, with background tracking, geofencing and activity recognition. Built with Nitro 1.0.",
   "license": "MIT",
   "repository": {
@@ -72,12 +72,12 @@
     "react": "*"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.5",
-    "@types/react": "19.3.3",
-    "nitro-ui-core": "0.6.1",
-    "nitro-ui-renderer": "0.6.1",
+    "@types/bun": "^1.5.0",
+    "@types/react": "19.3.4",
+    "nitro-ui-core": "0.7.0",
+    "nitro-ui-renderer": "0.7.0",
     "nitrogen": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
     "react": "19.3.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
